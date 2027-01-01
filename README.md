@@ -5,13 +5,13 @@
 *[English below](#english)*
 
 ## Завантажити
-**[Nimvel_Setup.exe](https://github.com/nimvel-app/nimvel/releases/latest/download/Nimvel_Setup.exe)** (близько 700 МБ, Windows 10 або 11, 64 біти)
+**[Nimvel_Setup.exe](https://github.com/nimvel-app/nimvel/releases/latest/download/Nimvel_Setup.exe)** (близько 740 МБ, Windows 10 або 11, 64 біти)
 
 Це рання безкоштовна пробна версія.
 
 ## Як почати
 1. Запустіть завантажений файл.
-2. Windows може показати попередження, бо програма ще не має цифрового підпису. Натисніть **«Докладніше»**, потім **«Усе одно запустити»**. Якщо кнопок не видно, розтягніть вікно за край мишкою.
+2. Windows може показати попередження, бо програма ще не має цифрового підпису. Натисніть **«Докладніше»**, потім **«Усе одно запустити»**. Якщо кнопок не видно, розтягніть вікно за правий край або прокрутіть його вправо.
 3. Після встановлення біля годинника з'явиться іконка Nimvel. Натисніть її правою кнопкою і виберіть **Language**, щоб перемкнути на українську.
 4. Натисніть **Ctrl + Space**, скажіть думку й натисніть ще раз. Поки йде запис, іконка червона.
 5. Щоб прочитати нотатки, натисніть іконку правою кнопкою і виберіть **«Відкрити щоденник»**.
@@ -38,10 +38,10 @@
 
 **A voice diary for Windows. Press a shortcut, say a thought, and it becomes text. Everything stays on your computer.**
 
-**[Download Nimvel_Setup.exe](https://github.com/nimvel-app/nimvel/releases/latest/download/Nimvel_Setup.exe)** (about 700 MB, Windows 10 or 11, 64-bit). This is an early free trial version.
+**[Download Nimvel_Setup.exe](https://github.com/nimvel-app/nimvel/releases/latest/download/Nimvel_Setup.exe)** (about 740 MB, Windows 10 or 11, 64-bit). This is an early free trial version.
 
 1. Run the downloaded file.
-2. Windows may show a warning because the app is not digitally signed yet. Click **More info**, then **Run anyway**. If you cannot see the buttons, make the window wider by dragging its edge.
+2. Windows may show a warning because the app is not digitally signed yet. Click **More info**, then **Run anyway**. If you cannot see the buttons, make the window wider by dragging its right edge, or scroll it to the right.
 3. The Nimvel icon appears next to the clock.
 4. Press **Ctrl + Space**, say your thought, and press again. The icon is red while recording.
 5. Right-click the icon and open the diary to read your notes.
